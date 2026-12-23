@@ -1,0 +1,78 @@
+{
+  "source": "draft-haynes-nfsv4-flexfiles-v2.md",
+  "source_commit": "c3bf1ac8c101",
+  "source_sha256": "c537369c8c9b3f78aaa03dd55b7e40583ec9dfe8cefeb5a1b0482d2b968b62f3",
+  "document": "draft-haynes-nfsv4-flexfiles-v2-xor-parity",
+  "editorial_rewrites": [],
+  "publication_wording_rules": [
+    [
+      "\\b(this)(\\s+)draft(\\s+extends)\\b",
+      "\\1\\2specification\\3"
+    ],
+    [
+      "\\b(this)(\\s+)draft(\\s+(?:uses|allows))\\b",
+      "\\1\\2protocol\\3"
+    ],
+    [
+      "\\b(this)(\\s+)draft\\b",
+      "\\1\\2document"
+    ],
+    [
+      "\\b(proxy[ -]server)(\\s+)draft\\b",
+      "\\1\\2document"
+    ],
+    [
+      "\\b(either)(\\s+)draft\\b",
+      "\\1\\2document"
+    ]
+  ],
+  "sections": [
+    {
+      "heading": "FFV2_ENCODING_XOR_PARITY",
+      "owner": "xor-parity",
+      "level": 2,
+      "sha256": "b6026ee9de8ca3ee963cb57e84327d2a134030d9d8dbd3ec701d6c6ae9fa4b2e"
+    },
+    {
+      "heading": "Overview",
+      "owner": "xor-parity",
+      "level": 3,
+      "sha256": "a0a406b8efcb66fcbfa5e5b95e9eb6915ccecb85c8aa4369b7404b571fdd6759"
+    },
+    {
+      "heading": "Encoding",
+      "owner": "xor-parity",
+      "level": 3,
+      "sha256": "6624fb2706e9c4b8fa2d7c2f4bcfaeed96413d07829efdb9faa55129ae856715"
+    },
+    {
+      "heading": "Recovery",
+      "owner": "xor-parity",
+      "level": 3,
+      "sha256": "7e25f56cdaae172678ee5263b57da3b23f4f64612c14b07527c5f1b1f2b557f4"
+    },
+    {
+      "heading": "Interoperability",
+      "owner": "xor-parity",
+      "level": 3,
+      "sha256": "e8a6808778ba765c807f86b8967495f60c9fceccca724171c47a2a9b49cff0af"
+    },
+    {
+      "heading": "XOR_PARITY Interoperability Test Vectors",
+      "owner": "xor-parity",
+      "level": 3,
+      "sha256": "57d53a258c233610eda37732d8c132b0f1a2aab5b33399e624f9c3698c578f00"
+    },
+    {
+      "heading": "XOR_PARITY Shard Sizes",
+      "owner": "xor-parity",
+      "level": 3,
+      "sha256": "2d783c8799cbb300656a8b9087e1b38ae77b2a2b7534d786d4c7987fb960d46f"
+    },
+    {
+      "heading": "Requirements Language",
+      "owner": "all",
+      "treatment": "BCP 14 boilerplate"
+    }
+  ]
+}
